@@ -11,6 +11,8 @@
 
 <img src="assets/marquee.svg" alt="Liafrik ecosystem" width="100%"/>
 
+<img src="assets/stats.svg" alt="22 produits · Dubaï et Yaoundé · FR et EN · XOF USD AED" width="100%"/>
+
 </div>
 
 ---
@@ -23,6 +25,13 @@
 <a href="https://gosukulu.com"><img src="assets/card-sukulu.svg" alt="Sukulu" width="49%"/></a>
 <a href="https://afrik.cloud"><img src="assets/card-afrik-art.svg" alt="Afrik Art" width="49%"/></a>
 </div>
+
+## 🔄 Un écosystème connecté · A connected ecosystem
+
+<div align="center"><img src="assets/flow.svg" alt="POS Flow synchronise le stock avec Zanldo et d'autres canaux" width="100%"/></div>
+
+Le stock de POS Flow se synchronise dans les deux sens avec la marketplace Zanldo et d'autres canaux de vente, via une API dédiée.
+POS Flow's stock syncs both ways with the Zanldo marketplace and other sales channels through a dedicated API.
 
 ## 🌍 L'écosystème Liafrik · The Liafrik ecosystem
 
