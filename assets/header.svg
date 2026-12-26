@@ -12,7 +12,7 @@
 <rect x=".5" y=".5" width="999" height="339" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
 <text x="64" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" letter-spacing="4" fill="#7ee7d6" font-weight="600">LIAFRIK TECH  ·  BIEDAVINC CLOUD</text>
 <text x="64" y="188" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="url(#tx)">Software for African commerce</text>
-<text x="64" y="232" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#cbd5e1">Multi-tenant SaaS platforms, built to scale, secure by design.</text>
-<text x="64" y="262" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#94a3b8">Plateformes SaaS multi-boutiques, pensées pour l'Afrique.</text>
+<text x="64" y="232" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#cbd5e1">One connected ecosystem: commerce, education, health, finance and more.</text>
+<text x="64" y="262" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#94a3b8">Un écosystème SaaS aux racines africaines et à la vision mondiale.</text>
 <rect x="64" y="288" width="0" height="3" rx="1.5" fill="#2dd4bf"><animate attributeName="width" values="0;180;180" keyTimes="0;.4;1" dur="3s" fill="freeze"/></rect>
 </g></svg>
